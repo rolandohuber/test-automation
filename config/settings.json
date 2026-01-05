@@ -1,5 +1,5 @@
 {
   "featureA": false,
-  "featureB": false,
+  "featureB": true,
   "timeout": 30
 }
